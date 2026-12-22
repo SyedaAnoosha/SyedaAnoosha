@@ -1,0 +1,14 @@
+{
+  "name": "github-profile",
+  "version": "1.0.0",
+  "description": "Graphics and stats for the GitHub profile README",
+  "scripts": {
+    "brand": "node build/brand.mjs",
+    "stats": "node build/stats.mjs",
+    "build": "node build/brand.mjs && node build/stats.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  },
+  "private": true
+}

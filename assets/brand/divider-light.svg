@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" role="img" aria-labelledby="t">
+<title id="t">Section divider</title>
+<rect x="0" y="16" width="566" height="1" fill="#c6d3df"/>
+<rect x="634" y="16" width="566" height="1" fill="#c6d3df"/>
+<path d="M586 22 L600 15 L614 22 L600 29 Z" fill="#6f7d93" stroke="#ffffff" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M586 16 L600 9 L614 16 L600 23 Z" fill="#1c2433" stroke="#ffffff" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M586 10 L600 3 L614 10 L600 17 Z" fill="#b8358a" stroke="#ffffff" stroke-width="0.7" stroke-linejoin="round"/>
+</svg>
