@@ -45,7 +45,7 @@ What I enjoy most are the decisions behind reliable software: how the data is st
 | **Nexcell Solutions**<br>Full Stack Engineering Intern · Remote, London | Booking rules with row locking so two requests can never double-book; role- and branch-scoped access; two-way Google and Microsoft 365 sync | Dec 2026 – now |
 | **Effective Risk Management**<br>Software Engineering Intern · Remote, Australia | Deterministic risk scoring with bounded LLM classification, resumable SEC EDGAR pipelines and a full-stack marketplace | Jun – Aug 2026 |
 | **10Pearls**<br>Data Science Intern · Remote | End-to-end 72-hour air quality forecasting with MLOps automation and model explainability | Dec 2025 – Feb 2026 |
-| **Buildables**<br>AI Fellow · Remote | A RAG-grounded prompt optimisation platform and a voice-to-voice AI assistant | Aug – Nov 2025 |
+| **Buildables**<br>AI Fellow · Remote | A prompt optimisation platform and a voice-to-voice AI assistant | Aug – Nov 2025 |
 | **TIERS Limited**<br>Django Intern · Remote | Full-stack web apps with Django REST Framework and React, including custom authentication | Jun – Aug 2025 |
 | **BitsPro**<br>Backend Developer Intern · Hyderabad | REST APIs in Go with GORM, covered by unit and integration tests | Jan – Apr 2024 |
 
@@ -77,7 +77,7 @@ What I enjoy most are the decisions behind reliable software: how the data is st
 | **Practicable** | Learning and commerce platform. 42-table PostgreSQL schema with 42 Alembic migrations, 157 REST endpoints, idempotent Stripe fulfilment, RBAC, immutable audit logs and one entitlement gate on every access path. 582 Pytest tests across 45 modules, plus Playwright end-to-end suites | [Code](https://github.com/SyedaAnoosha/practicable) |
 | **Pearls AQI Predictor** | 72-hour air quality forecasts for Hyderabad. 45 features with no look-ahead bias; 5 models compared under `TimeSeriesSplit`, LightGBM best at R² 0.98 and RMSE 3.24. Hourly ingestion and daily retraining on GitHub Actions, with SHAP explanations | [Code](https://github.com/SyedaAnoosha/AQI-Predictor) · [Demo](https://hyderabad-pearls-aqi-predictor.streamlit.app/) |
 | **FocusAid** | Productivity app for people with ADHD. Deterministic 4-factor task ranking so AI never biases the order; LLaMA 3, Gemma and Phi-2 fine-tuned with LoRA for task breakdown; 33 endpoints over a 7-table schema and a 20-screen React Native app | [Code](https://github.com/SyedaAnoosha/FocusAid) |
-| **PromptTune** | Prompt optimiser grounded in a 384-dimension Pinecone index of prompt-engineering material, with deterministic parsing of the output into prompt, rationale and evaluation checklist | [Code](https://github.com/SyedaAnoosha/buildables-ai-fellowship-tasks/tree/main/Prompt-Engineering) |
+| **PromptTune** | Prompt optimiser built on a five-step framework, with a 384-dimension Pinecone index of prompt-engineering material and deterministic parsing of the output into prompt, rationale and evaluation checklist | [Code](https://github.com/SyedaAnoosha/AI-Projects/tree/main/PromptTune) |
 | **Affordable Meals** | Budget and nutrition planner for UN SDGs 1 and 2. 17-endpoint Express API, 20 versioned migrations over 15 PostgreSQL tables, deterministic carbon scoring and LLM failover from OpenRouter to Groq to local data | [Code](https://github.com/SyedaAnoosha/AffordableMeals) · [Demo](https://affordable-meals.vercel.app) |
 
 More on my [portfolio](https://syedaanoosha.vercel.app/projects), with the engineering decisions behind each one.
